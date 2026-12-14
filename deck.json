@@ -2586,6 +2586,708 @@
             "tags": [
                 "countries"
             ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "1",
+                "eins",
+                ""
+            ],
+            "guid": "vT_~>11I`y",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "2",
+                "zwei",
+                ""
+            ],
+            "guid": "t-I%=tI_%O",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "3",
+                "drei",
+                ""
+            ],
+            "guid": "uIePUxs`f]",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "4",
+                "vier",
+                ""
+            ],
+            "guid": "K}IPU=q*Cn",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "5",
+                "fünf",
+                ""
+            ],
+            "guid": "i<%/!!56u.",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "6",
+                "sechs",
+                ""
+            ],
+            "guid": "kZnO^JW)<~",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "7",
+                "sieben",
+                ""
+            ],
+            "guid": "e<DF,yc5uw",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "8",
+                "acht",
+                ""
+            ],
+            "guid": "uIRFeMU!<~",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "9",
+                "neun",
+                ""
+            ],
+            "guid": "f)-aK$X+F4",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "10",
+                "zehn",
+                ""
+            ],
+            "guid": "N=V`A(h5J9",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "11",
+                "elf",
+                ""
+            ],
+            "guid": "f;rh&2>44u",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "12",
+                "zwölf",
+                ""
+            ],
+            "guid": "f:se&!(yQQ",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "20",
+                "zwanzig",
+                ""
+            ],
+            "guid": "ww8q[i/!}l",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "30",
+                "dreißig",
+                ""
+            ],
+            "guid": "z>cd=<=9xH",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "40",
+                "vierzig",
+                ""
+            ],
+            "guid": "yz+A_!hv<$",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "50",
+                "fünfzig",
+                ""
+            ],
+            "guid": "F)P~mjGH.L",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "60",
+                "sechzig",
+                ""
+            ],
+            "guid": "s6Q`62ode2",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "70",
+                "siebzig",
+                ""
+            ],
+            "guid": "ja#@|Iz}[P",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "80",
+                "achtzig",
+                ""
+            ],
+            "guid": "hG|G|g1XIB",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "90",
+                "neunzig",
+                ""
+            ],
+            "guid": "Pgw#zh*[~k",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "100",
+                "einhundert",
+                ""
+            ],
+            "guid": "BpH1Hf$]0(",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "21",
+                "einundzwanzig",
+                ""
+            ],
+            "guid": "k>pI<Y1k4o",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "See you tomorrow!",
+                "Bis morgen!",
+                ""
+            ],
+            "guid": "Ok(*AU&*@%",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "invitation",
+                "die Einladung, die Einladungen",
+                ""
+            ],
+            "guid": "JgI(qv9aiA",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Emma is eight years old.",
+                "Emma ist acht Jahre alt. (short: Emma ist acht.)",
+                ""
+            ],
+            "guid": "m[~D[BBt!x",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to celebrate",
+                "feiern (feiert, feierte, hat gefeiert)",
+                ""
+            ],
+            "guid": "L]k9uR0&Oo",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "birthday",
+                "der Geburtstag, die Geburtstage",
+                ""
+            ],
+            "guid": "r7|DocVaHG",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "gift / present",
+                "das Geschenk, die Geschenke",
+                ""
+            ],
+            "guid": "CPhn<)q?h_",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I am turning eight.",
+                "Ich werde acht Jahre alt. (short: Ich werde acht.)",
+                ""
+            ],
+            "guid": "p;(}wfQMr|",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Lotte is turning eight.",
+                "Lotte wird acht Jahre alt. (short: Lotte wird acht.)",
+                ""
+            ],
+            "guid": "psO]55B1,A",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "person",
+                "die Person, die Personen",
+                ""
+            ],
+            "guid": "L4Xs3c@o>H",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How old is Emma?",
+                "Wie alt ist Emma?",
+                ""
+            ],
+            "guid": "jmRHqPbff|",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "how many",
+                "wie viele",
+                ""
+            ],
+            "guid": "w<rLQyPuAG",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "number",
+                "die Zahl, die Zahlen",
+                ""
+            ],
+            "guid": "k$HYVZDFTn",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to answer / to return a call",
+                "antworten (antwortet, antwortete, hat geantwortet)",
+                ""
+            ],
+            "guid": "Ig)a-fH%G?",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "three times",
+                "dreimal",
+                ""
+            ],
+            "guid": "lOu!Px}~v{",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "twice",
+                "zweimal",
+                ""
+            ],
+            "guid": "rC;oj+-lWd",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to ask",
+                "fragen (fragt, fragte, hat gefragt)",
+                ""
+            ],
+            "guid": "fAmqMToRA8",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "lost and found",
+                "das Fundbüro, die Fundbüros",
+                ""
+            ],
+            "guid": "IZ^UA(x*h-",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "cell phone",
+                "das Handy, die Handys",
+                ""
+            ],
+            "guid": "Kp!]d%jf.n",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "cell phone number",
+                "die Handynummer, die Handynummern",
+                ""
+            ],
+            "guid": "KVgJ-;jDX]",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to hear / to listen to (something)",
+                "(etwas) hören (hört, hörte, hat gehört)",
+                ""
+            ],
+            "guid": "i/5PU$cuL2",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I am 22 years old.",
+                "Ich bin 22 Jahre alt. (short: Ich bin 22.)",
+                ""
+            ],
+            "guid": "sApJ&mK|i+",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "0",
+                "null",
+                ""
+            ],
+            "guid": "Gr`XaBMLGz",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "radio",
+                "das Radio, die Radios",
+                ""
+            ],
+            "guid": "O;WgZX#c^/",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to speak with someone",
+                "mit jemandem sprechen",
+                ""
+            ],
+            "guid": "I?:Yr2u7.K",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "telephone number",
+                "die Telefonnummer, die Telefonnummern",
+                ""
+            ],
+            "guid": "htA?rJ_q6a",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "My telephone number is ...",
+                "Meine Telefonnummer ist ...",
+                ""
+            ],
+            "guid": "o.YnyKcMy9",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is your telephone number? (informal)",
+                "Wie ist deine Telefonnummer?",
+                ""
+            ],
+            "guid": "uK$$#{cS;l",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is your telephone number? (formal)",
+                "Wie ist Ihre Telefonnummer?",
+                ""
+            ],
+            "guid": "HGrN6AdWlD",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to lose something",
+                "etwas verlieren (verliert, verlor, hat verloren)",
+                ""
+            ],
+            "guid": "zI^shxo+s6",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "important",
+                "wichtig (wichtiger, am wichtigsten)",
+                ""
+            ],
+            "guid": "M,hmt!mwOG",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How old are you? (informal)",
+                "Wie alt bist du?",
+                ""
+            ],
+            "guid": "Ps}qJ*rQ94",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How old are you? (formal)",
+                "Wie alt sind Sie?",
+                ""
+            ],
+            "guid": "vH@eLJ-`ge",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
         }
     ],
     "reviewLimit": null,
