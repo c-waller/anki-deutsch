@@ -3288,6 +3288,149 @@
             "tags": [
                 "dw-german"
             ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "The police station is on Schreinerstraße.",
+                "Die Polizei ist in der Schreinerstraße.",
+                ""
+            ],
+            "guid": "Dj%pSw&(5T",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to be missing",
+                "fehlen (fehlt, fehlte, hat gefehlt)",
+                ""
+            ],
+            "guid": "FhV6?5/;Y=",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I&#x27;m doing well. (short, casual)",
+                "Mir geht&#x27;s gut.",
+                ""
+            ],
+            "guid": "ktRp{RwKeW",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to write (something)",
+                "(etwas) schreiben (schreibt, schrieb, hat geschrieben)",
+                ""
+            ],
+            "guid": "Mh%/FhH|Is",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to call someone (on the phone)",
+                "mit jemandem telefonieren (telefoniert, telefonierte, hat telefoniert)",
+                ""
+            ],
+            "guid": "NRF)7w)5|p",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Good luck!",
+                "Viel Glück!",
+                ""
+            ],
+            "guid": "eE#G<.A-|Y",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "why",
+                "warum",
+                ""
+            ],
+            "guid": "v)?4j45DyA",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Who is it? / Who&#x27;s there?",
+                "Wer ist da?",
+                ""
+            ],
+            "guid": "P>njz:G&P7",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is the name of the street?",
+                "Wie heißt die Straße?",
+                ""
+            ],
+            "guid": "K>Fu2g|Z0q",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Where are you? (informal)",
+                "Wo bist du?",
+                ""
+            ],
+            "guid": "yT1K-A`#ye",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Where is the police station?",
+                "Wo ist die Polizei?",
+                ""
+            ],
+            "guid": "HH^PK9yW!@",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
         }
     ],
     "reviewLimit": null,
