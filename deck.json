@@ -4042,6 +4042,1048 @@
             "tags": [
                 "dw-german"
             ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We are students in Pennsylvania. [sein]",
+                "Wir sind Studenten in Pennsylvania.<br><small>sein → wir sind</small>",
+                ""
+            ],
+            "guid": "uO{Jv7>a!.",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sein"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Is the lamp broken? [sein]",
+                "Ist die Lampe kaputt?<br><small>sein → sie (die Lampe) ist</small>",
+                ""
+            ],
+            "guid": "A}Q,`V$0r*",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sein"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you Mr. Weber? (formal) [sein]",
+                "Sind Sie Herr Weber?<br><small>sein → Sie sind</small>",
+                ""
+            ],
+            "guid": "ql`{er$Jy!",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sein"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you a German teacher? (informal, to a man) [sein]",
+                "Bist du Deutschlehrer?<br><small>sein → du bist · no article before jobs</small>",
+                ""
+            ],
+            "guid": "y6>w>T:Ad^",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sein"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you all tourists? (informal plural) [sein]",
+                "Seid ihr Touristen?<br><small>sein → ihr seid · ihr = you all (informal)</small>",
+                ""
+            ],
+            "guid": "I,i[~SeS|",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "ihr",
+                "konjugation",
+                "sein"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "The drinks are here. [sein]",
+                "Die Getränke sind hier.<br><small>sein → sie (die Getränke) sind</small>",
+                ""
+            ],
+            "guid": "hIz]kMYzf@",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sein"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We have a problem. [haben]",
+                "Wir haben ein Problem.<br><small>haben → wir haben</small>",
+                ""
+            ],
+            "guid": "iUx+k2U#J%",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "haben",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you have a cell phone number? (informal) [haben]",
+                "Hast du eine Handynummer?<br><small>haben → du hast (no b!)</small>",
+                ""
+            ],
+            "guid": "wc?/873IAx",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "haben",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "She has a gift for Emma. [haben]",
+                "Sie hat ein Geschenk für Emma.<br><small>haben → sie hat · für = for</small>",
+                ""
+            ],
+            "guid": "Q*/5}Ki3Np",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "haben",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you all have an invitation? (informal plural) [haben]",
+                "Habt ihr eine Einladung?<br><small>haben → ihr habt</small>",
+                ""
+            ],
+            "guid": "zRy`Toq[$-",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "haben",
+                "ihr",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you speak French? (informal) [sprechen]",
+                "Sprichst du Französisch?<br><small>sprechen → du sprichst (e → i)</small>",
+                ""
+            ],
+            "guid": "cX_<xp-`$T",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sprechen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Emma speaks English and German. [sprechen]",
+                "Emma spricht Englisch und Deutsch.<br><small>sprechen → sie spricht (e → i)</small>",
+                ""
+            ],
+            "guid": "sQk`L`>`!#",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sprechen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We speak German in the course. [sprechen]",
+                "Wir sprechen im Kurs Deutsch.<br><small>sprechen → wir sprechen (no change) · im = in dem</small>",
+                ""
+            ],
+            "guid": "hnIG%-(R(J",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sprechen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Who's speaking? (on the phone) [sprechen]",
+                "Wer spricht da?<br><small>sprechen → wer spricht</small>",
+                ""
+            ],
+            "guid": "nqqg~dEjEF",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sprechen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you speak English? (formal, to a stranger) [sprechen]",
+                "Sprechen Sie Englisch?<br><small>sprechen → Sie sprechen (no change)</small>",
+                ""
+            ],
+            "guid": "pil3M_!a|R",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "sprechen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you all speak German? (informal plural) [sprechen]",
+                "Sprecht ihr Deutsch?<br><small>sprechen → ihr sprecht (no change)</small>",
+                ""
+            ],
+            "guid": "t`7H-[;]z<",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "ihr",
+                "konjugation",
+                "sprechen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you helping Nico? (informal) [helfen]",
+                "Hilfst du Nico?<br><small>helfen → du hilfst (e → i)</small>",
+                ""
+            ],
+            "guid": "gYYelg,pUp",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "helfen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Who's helping Emma? [helfen]",
+                "Wer hilft Emma?<br><small>helfen → wer hilft (e → i)</small>",
+                ""
+            ],
+            "guid": "kvxP]YWOa<",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "helfen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I'm happy to help. [helfen]",
+                "Ich helfe gern.<br><small>helfen → ich helfe (no change for ich)</small>",
+                ""
+            ],
+            "guid": "xg%2J+ep!M",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "helfen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What are you drinking? (informal) [trinken]",
+                "Was trinkst du?<br><small>trinken → du trinkst</small>",
+                ""
+            ],
+            "guid": "jGG{e[.lp>",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "trinken"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What would you like to drink? (formal, literally: what do you drink?) [trinken]",
+                "Was trinken Sie?<br><small>trinken → Sie trinken</small>",
+                ""
+            ],
+            "guid": "qkFTT/<w?b",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "trinken"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What are you all drinking? (at a party, informal plural) [trinken]",
+                "Was trinkt ihr?<br><small>trinken → ihr trinkt</small>",
+                ""
+            ],
+            "guid": "IlXY/zEM7<",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "trinken"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We drink coffee in the office. [trinken]",
+                "Wir trinken Kaffee im Büro.<br><small>trinken → wir trinken</small>",
+                ""
+            ],
+            "guid": "O5E6rgHMen",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "trinken"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Lotte doesn't like drinking coffee. [trinken + gern]",
+                "Lotte trinkt nicht gern Kaffee.<br><small>trinken → sie trinkt · nicht gern = don't like to</small>",
+                ""
+            ],
+            "guid": "r-=k5^{I17",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "trinken"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What are you all doing here? (informal plural) [machen]",
+                "Was macht ihr hier?<br><small>machen → ihr macht</small>",
+                ""
+            ],
+            "guid": "zdT@+}N`Ab",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "ihr",
+                "konjugation",
+                "machen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is Nico doing now? [machen]",
+                "Was macht Nico jetzt?<br><small>machen → er macht</small>",
+                ""
+            ],
+            "guid": "vj,i^KPI{y",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "machen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We're throwing a party. [machen]",
+                "Wir machen eine Party.<br><small>machen → wir machen</small>",
+                ""
+            ],
+            "guid": "fYu{OfB/t6",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "machen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What do you like to do? (informal, hobbies) [machen + gern]",
+                "Was machst du gern?<br><small>machen → du machst</small>",
+                ""
+            ],
+            "guid": "Gqn)8Z_iGr",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "machen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Where is the pilot from? (female) [kommen]",
+                "Woher kommt die Pilotin?<br><small>kommen → sie kommt</small>",
+                ""
+            ],
+            "guid": "K9!G`3ln,^",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "kommen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you coming too? (informal) [kommen]",
+                "Kommst du auch?<br><small>kommen → du kommst</small>",
+                ""
+            ],
+            "guid": "G+:9fD|iIZ",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "kommen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "They are from Austria. [kommen]",
+                "Sie kommen aus Österreich.<br><small>kommen → sie (they) kommen · same form as Sie (formal you)</small>",
+                ""
+            ],
+            "guid": "nY8nahOpCm",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "kommen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Where are you all from? (informal plural) [kommen]",
+                "Woher kommt ihr?<br><small>kommen → ihr kommt</small>",
+                ""
+            ],
+            "guid": "x(uhE6`*])",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "kommen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Does Emma live in Berlin? [wohnen]",
+                "Wohnt Emma in Berlin?<br><small>wohnen → sie wohnt</small>",
+                ""
+            ],
+            "guid": "LccJ!~yvL5",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wohnen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We live in Switzerland. [wohnen]",
+                "Wir wohnen in der Schweiz.<br><small>wohnen → wir wohnen · in der Schweiz</small>",
+                ""
+            ],
+            "guid": "K,5~J-,7Y+",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wohnen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "My uncle lives in Canada. [wohnen]",
+                "Mein Onkel wohnt in Kanada.<br><small>wohnen → er wohnt</small>",
+                ""
+            ],
+            "guid": "zMB0ey1VDF",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wohnen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Where do you all live? (informal plural) [wohnen]",
+                "Wo wohnt ihr?<br><small>wohnen → ihr wohnt</small>",
+                ""
+            ],
+            "guid": "PUiur7WfMt",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wohnen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "My aunt is called Ada. [heißen]",
+                "Meine Tante heißt Ada.<br><small>heißen → sie heißt (same as du heißt)</small>",
+                ""
+            ],
+            "guid": "NLeB(cC%wX",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "heißen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What are your names? (informal plural) [heißen]",
+                "Wie heißt ihr?<br><small>heißen → ihr heißt (same as du/er!)</small>",
+                ""
+            ],
+            "guid": "mHZS1PmV+D",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "heißen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "The taxi driver is called Max. [heißen]",
+                "Der Taxifahrer heißt Max.<br><small>heißen → er heißt</small>",
+                ""
+            ],
+            "guid": "fAkji~C;u:",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "heißen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What do you study? (informal, at university) [studieren]",
+                "Was studierst du?<br><small>studieren → du studierst</small>",
+                ""
+            ],
+            "guid": "kEx5$^4pW`",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "studieren"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I study computer science and French. [studieren]",
+                "Ich studiere Informatik und Französisch.<br><small>studieren → ich studiere · new: die Informatik</small>",
+                ""
+            ],
+            "guid": "um=ZmuqbT1",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "studieren"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We're learning the numbers. [lernen]",
+                "Wir lernen die Zahlen.<br><small>lernen → wir lernen</small>",
+                ""
+            ],
+            "guid": "QF/jp>BepW",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "lernen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Nico is learning German in the language course. [lernen]",
+                "Nico lernt Deutsch im Sprachkurs.<br><small>lernen → er lernt</small>",
+                ""
+            ],
+            "guid": "C-J.Q$5lvV",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "lernen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How old are you turning? (informal) [werden]",
+                "Wie alt wirst du?<br><small>werden → du wirst (irregular)</small>",
+                ""
+            ],
+            "guid": "e%O[#F}lUj",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "werden"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We're turning 21. [werden]",
+                "Wir werden einundzwanzig.<br><small>werden → wir werden</small>",
+                ""
+            ],
+            "guid": "nYn,S%mo@h",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "werden"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "He's becoming a pilot. [werden]",
+                "Er wird Pilot.<br><small>werden → er wird (irregular) · werden = to become</small>",
+                ""
+            ],
+            "guid": "m:mQ8}3T%,",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "werden"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you know the address? (informal) [wissen]",
+                "Weißt du die Adresse?<br><small>wissen → du weißt (irregular)</small>",
+                ""
+            ],
+            "guid": "ea;q;nJ,7{",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wissen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "She doesn't know the telephone number. [wissen]",
+                "Sie weiß die Telefonnummer nicht.<br><small>wissen → sie weiß (no -t ending!)</small>",
+                ""
+            ],
+            "guid": "iIU:+ZrZH6",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wissen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We don't know. [wissen]",
+                "Wir wissen es nicht.<br><small>wissen → wir wissen</small>",
+                ""
+            ],
+            "guid": "C]eq0S+*s*",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wissen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you know where Nico lives? (informal) [wissen]",
+                "Weißt du, wo Nico wohnt?<br><small>after wo… the verb goes to the END: wo Nico wohnt</small>",
+                ""
+            ],
+            "guid": "LZ!R!v(u?<",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "wissen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I'm looking for the police station. [suchen]",
+                "Ich suche die Polizei.<br><small>suchen → ich suche</small>",
+                ""
+            ],
+            "guid": "tp>6?QEA}u",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "suchen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What are you looking for? (formal) [suchen]",
+                "Was suchen Sie?<br><small>suchen → Sie suchen</small>",
+                ""
+            ],
+            "guid": "th5!%>E9;;",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "suchen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Nico is looking for his bag. [suchen]",
+                "Nico sucht seine Tasche.<br><small>suchen → er sucht · seine = his</small>",
+                ""
+            ],
+            "guid": "AgliD<JDdn",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "suchen"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Emma is losing her cell phone. [verlieren]",
+                "Emma verliert ihr Handy.<br><small>verlieren → sie verliert · ihr = her</small>",
+                ""
+            ],
+            "guid": "v2#:fdu>,v",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "ihr",
+                "konjugation",
+                "verlieren"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "She's writing an email. [schreiben]",
+                "Sie schreibt eine E-Mail.<br><small>schreiben → sie schreibt</small>",
+                ""
+            ],
+            "guid": "g.vczWPHD-",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "schreiben"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you writing an email? (informal) [schreiben]",
+                "Schreibst du eine E-Mail?<br><small>schreiben → du schreibst</small>",
+                ""
+            ],
+            "guid": "B]!f$A8F|.",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "schreiben"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We're writing the answers. [schreiben]",
+                "Wir schreiben die Antworten.<br><small>schreiben → wir schreiben</small>",
+                ""
+            ],
+            "guid": "P2PVGB`h6{",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "schreiben"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Do you hear that? (informal) [hören]",
+                "Hörst du das?<br><small>hören → du hörst</small>",
+                ""
+            ],
+            "guid": "jTA2mgc.WT",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "hören",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We're listening to music. [hören]",
+                "Wir hören Musik.<br><small>hören → wir hören</small>",
+                ""
+            ],
+            "guid": "k7j!V`~0K}",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "hören",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "He's listening to the radio. [hören]",
+                "Er hört Radio.<br><small>hören → er hört</small>",
+                ""
+            ],
+            "guid": "toA{,A3k:k",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "hören",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Why aren't you answering? (informal) [antworten]",
+                "Warum antwortest du nicht?<br><small>antworten → du antwortest (stem ends in -t → extra e)</small>",
+                ""
+            ],
+            "guid": "B%2aBb/J16",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "antworten",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "She answers correctly. [antworten]",
+                "Sie antwortet richtig.<br><small>antworten → sie antwortet (extra e)</small>",
+                ""
+            ],
+            "guid": "lH6(45T#CL",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "antworten",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you asking the German teacher? (informal, female teacher) [fragen]",
+                "Fragst du die Deutschlehrerin?<br><small>fragen → du fragst</small>",
+                ""
+            ],
+            "guid": "irfs^Eb<zT",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "fragen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "The tourist asks: \"Where is the hotel?\" [fragen]",
+                "Der Tourist fragt: „Wo ist das Hotel?“<br><small>fragen → er fragt</small>",
+                ""
+            ],
+            "guid": "hQ/FsV&6~<",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "fragen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How much does the pizza cost? [kosten]",
+                "Wie viel kostet die Pizza?<br><small>kosten → sie kostet (extra e) · wie viel = how much</small>",
+                ""
+            ],
+            "guid": "geSK9gk)@s",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "kosten"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "The drinks cost nine euros. [kosten]",
+                "Die Getränke kosten neun Euro.<br><small>kosten → sie (they) kosten · Euro has no plural -s</small>",
+                ""
+            ],
+            "guid": "ym`Y9.&#={",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "kosten"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We're celebrating Emma's birthday. [feiern]",
+                "Wir feiern Emmas Geburtstag.<br><small>feiern → wir feiern · Emmas = Emma's (no apostrophe)</small>",
+                ""
+            ],
+            "guid": "Fa`?qR3|`J",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "feiern",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you all celebrating too? (informal plural) [feiern]",
+                "Feiert ihr auch?<br><small>feiern → ihr feiert</small>",
+                ""
+            ],
+            "guid": "c%kx?+B3`#",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "feiern",
+                "ihr",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Nico is on the phone with the police. [telefonieren]",
+                "Nico telefoniert mit der Polizei.<br><small>telefonieren → er telefoniert</small>",
+                ""
+            ],
+            "guid": "qM9ZDG=d;7",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "konjugation",
+                "telefonieren"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "The telephone isn't working. [funktionieren]",
+                "Das Telefon funktioniert nicht.<br><small>funktionieren → es funktioniert</small>",
+                ""
+            ],
+            "guid": "bi_X6fd=zz",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "funktionieren",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Is your cell phone working? (informal) [funktionieren]",
+                "Funktioniert dein Handy?<br><small>funktionieren → es funktioniert · dein = your</small>",
+                ""
+            ],
+            "guid": "F6%E1QF3*g",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "funktionieren",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "We're flying to Switzerland. [fliegen]",
+                "Wir fliegen in die Schweiz.<br><small>fliegen → wir fliegen · in die Schweiz (going there)</small>",
+                ""
+            ],
+            "guid": "mtit?k#g:,",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "fliegen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Are you flying to Berlin? (informal) [fliegen]",
+                "Fliegst du nach Berlin?<br><small>fliegen → du fliegst · nach + city</small>",
+                ""
+            ],
+            "guid": "xYba]mO<9K",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "fliegen",
+                "konjugation"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "The house number is missing. [fehlen]",
+                "Die Hausnummer fehlt.<br><small>fehlen → sie fehlt</small>",
+                ""
+            ],
+            "guid": "p$1)+zvr]w",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "fehlen",
+                "konjugation"
+            ]
         }
     ],
     "reviewLimit": null,
